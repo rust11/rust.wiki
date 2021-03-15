@@ -1,1 +1,19 @@
-sksksks
+==RUST== 
+[[image:rust.JPG]]
+
+This wiki describes the RUST/SJ and RUST/XM PDP-11 operating systems.
+You are invited to extend and improve this documentation wiki.
+
+[[Commands]]
+[[Programs]]
+[[Drivers]]
+[[Manuals]]
+[[Overviews]]
+[[Windows]]
+[[Development]]
+[[About Rust]]
+
+[[XXDP]]
+[[Downloads]]
+[[Guestbook]]
+
