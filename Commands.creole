@@ -1,6 +1,20 @@
 ==Commands== 
 
-| **Standard Commands** | [[Legacy Commands]]| [[Language]]
+| **System** || [[Language]] || [[Legacy]]
+
+|[[Boot]]  |[[CD]]      |[[Copy]]    |[[Create]]|
+|[[Date]]  |[[Define]] |[[Delete]] |[[Differ]]     |[[Directory]] |[[Dismount]] |[[Display]] |[[Dump]]|
+|[[Edit]]  ||[[Exit]]       |              |[[Format]] |
+|[[Goto]]  |[[Help]]   |[[If]]     |[[Initialize]] |[[Install]]   |[[Load]]|
+|[[MD]]     |[[Mount]]  |[[Patch]]     |[[Print]]     |[[Protect]]  |[[R]]       |[[RD]]|
+|[[Remove]]|[[Rename]]  |[[Run]]        |[[Search]]    |[[Set]]      |[[Show]]    |
+|[[Time]]  |[[Type]]   |[[Unload]] |[[Undefine]]   |[[Unprotect]] |[[Wait]]|
+
+|[[Command Files]] |[[Control Keys]] |[[User Commands]] |[[Utilities]]|
+
+
+
+
 
 |[[Boot]]  |[[Build]]  |           |[[CC]]         |[[CD]]        |[[Compile]]  |[[Copy]]    |[[Create]]|
 |[[Date]]  |[[Define]] |[[Delete]] |[[Differ]]     |[[Directory]] |[[Dismount]] |[[Display]] |[[Dump]]|
@@ -11,4 +25,3 @@
 |[[Time]]  |[[Type]]   |[[Unload]] |[[Undefine]]   |[[Unprotect]] |[[Wait]]|
 
 |[[Command Files]] |[[Control Keys]] |[[User Commands]] |[[Utilities]]|
-
