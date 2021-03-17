@@ -6,7 +6,7 @@
 |[[Date]]  |[[Define]] |[[Delete]] |[[Differ]]     |[[Directory]] |[[Dismount]] |[[Display]] |[[Dump]]|
 |[[Edit]]  |[[Erase]]  |[[Execute]]|[[Exit]]       |              |[[Format]]   |[[Fortran]] |[[F77]]|
 |[[Goto]]  |[[Help]]   |[[If]]     |[[Initialize]] |[[Install]]   |[[Library]]  |[[Link]]    |[[Load]]|
-|[[Macro]] |[[MD]]     |[[Mount]]  |[ [Patch]]     |[[Print]]     |[[Protect]]  |[[R]]       |[[RD]]|
+|[[Macro]] |[[MD]]     |[[Mount]]  |[[Patch]]     |[[Print]]     |[[Protect]]  |[[R]]       |[[RD]]|
 |[[Remove]]|[[Rename]] |[[Rider]]  |[[Run]]        |[[Search]]    |[[Set]]      |[[Show]]    |[[Sort]]|
 |[[Time]]  |[[Type]]   |[[Unload]] |[[Undefine]]   |[[Unprotect]] |[[Wait]]|
 
