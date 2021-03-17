@@ -1,6 +1,6 @@
 ==Commands== 
 
-| **Standard Commands** | [[Legacy Commands]]|
+| **Standard Commands** | [[Legacy Commands]]| [[Language]]
 
 |[[Boot]]  |[[Build]]  |           |[[CC]]         |[[CD]]        |[[Compile]]  |[[Copy]]    |[[Create]]|
 |[[Date]]  |[[Define]] |[[Delete]] |[[Differ]]     |[[Directory]] |[[Dismount]] |[[Display]] |[[Dump]]|
