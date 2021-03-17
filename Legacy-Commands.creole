@@ -4,7 +4,7 @@
 
 [[Backup]] [[Format]] [[Ind]] 
 
-[[Assign]] [[Base]] [[Basic]] [[Close]] [[Examine]] [[Deposit]] [[Get]] [[GT]] \\
+[[Assign]] [[Base]] [[Basic]] [[Close]] [[Erase]] [[Examine]] [[Deposit]] [[Get]] [[GT]] \\
 [[Make]] [[Mung]] [[Reenter]] [[Reset]] [[Save]] [[Squeeze]] [[Start]] [[Teco]]\\
 
 
