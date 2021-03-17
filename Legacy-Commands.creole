@@ -5,8 +5,8 @@
 [[Backup]] [[Format]] [[Ind]] 
 
 [[Assign]] [[Base]] [[Basic]] [[Close]] [[Examine]] [[Deposit]] [[Get]] [[GT]] \\
-[[Make]] [[Mung]] [[Reenter]] [[Reset]] [[Save]] [[Start]] [[Teco]]\\
-\\
+[[Make]] [[Mung]] [[Reenter]] [[Reset]] [[Save]] [[Squeeze]] [[Start]] [[Teco]]\\
+
 
 [[Dibol]] [[Maree]] 
 
