@@ -6,10 +6,10 @@
 |[[Boot]]   |[[Date]]     |[[Edit]]    |[[Patch]]   |[[Search]] |[[Unload]]    |
 |[[CD]]     |[[Define]]   |[[Help]]    |[[Print]]   |[[Set]]    |[[Undefine]]  |
 |[[Copy]]   |[[Delete]]   |[[Init]]    |[[Protect]] |[[Show]]   |[[Unprotect]] |
-|[[Create]] |[[Differ]]   |[[Install]] |[[Remove]]  |[[Time]]   |              |
-|           |[[Dismount]] |[[Load]]    |[[Rename]]  |[[Type]]   |              |
-|           |[[Display]]  |[[MD]]      |[[R Run ]]  |           |              |
-|           |[[Dump]]|    |[[Mount]]   |            |           |              |
+|[[Create]] |[[Dismount]] |[[Install]] |[[Remove]]  |[[Time]]   |              |
+|           |[[Display]]  |[[Load]]    |[[Rename]]  |[[Type]]   |              |
+|           |             |[[MD]]      |[[R Run ]]  |           |              |
+|           |             |[[Mount]]   |            |           |              |
 
 
 
