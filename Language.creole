@@ -1,0 +1,8 @@
+
+==Commands== 
+
+| **Standard Commands** | [[Legacy Commands]]| [[Language]]
+
+|[[Basic]]    |[[Build]]  |[[CC]] |[[Compile]]| 
+|[[Dibol]] |[[Execute]]    |[[Fortran]] |[[F77]]|
+|[[Library]]  |[[Link]] |[[Macro]] |[[Rider]]  
