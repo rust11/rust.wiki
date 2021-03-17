@@ -2,8 +2,18 @@
 
 | **System** || [[Language]] || [[Legacy]]
 
-|[[Boot]]  |[[CD]]      |[[Copy]]    |[[Create]]|
-|[[Date]]  |[[Define]] |[[Delete]] |[[Differ]]     |[[Directory]] |[[Dismount]] |[[Display]] |[[Dump]]|
+|
+|[[Boot]]   |[[Date]]     |[[Edit]]    |[[Patch]]   |[[Search]] |[[Unload]]    |
+|[[CD]]     |[[Define]]   |[[Help]]    |[[Print]]   |[[Set]]    |[[Undefine]]  |
+|[[Copy]]   |[[Delete]]   |[[Init]]    |[[Protect]] |[[Show]]   |[[Unprotect]] |
+|[[Create]] |[[Differ]]   |[[Install]] |[[Remove]]  |[[Time]]   |              |
+|           |[[Dismount]] |[[Load]]    |[[Rename]]  |[[Type]]   |              |
+|           |[[Display]]  |[[MD]]      |[[R Run ]]  |           |              |
+|           |[[Dump]]|    |[[Mount]]   |            |           |              |
+
+
+
+[[Date]]  |[[Define]] |[[Delete]] |[[Differ]]     |[[Directory]] |[[Dismount]] |[[Display]] |[[Dump]]|
 |[[Edit]]  ||[[Exit]]       |              |[[Format]] |
 |[[Goto]]  |[[Help]]   |[[If]]     |[[Initialize]] |[[Install]]   |[[Load]]|
 |[[MD]]     |[[Mount]]  |[[Patch]]     |[[Print]]     |[[Protect]]  |[[R]]       |[[RD]]|
