@@ -1,6 +1,6 @@
 ==Commands== 
 
-|| [[Standard Commands]] || **Legacy Commands** ||
+||[[Commands]] || **Legacy Commands** ||
 
 [[ASSIGN_COMMAND|ASSIGN]]\\
 [[BACKUP_COMMAND|BACKUP]]   [[BOOT_COMMAND|BOOT]]\\
