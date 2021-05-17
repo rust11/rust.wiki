@@ -1,5 +1,8 @@
 ==RUST== 
 
+This is not an active wiki. 
+
+
 This wiki describes the RUST/SJ and RUST/XM PDP-11 operating systems.
 
 [[About Rust]]\\
